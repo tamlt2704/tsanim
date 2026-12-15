@@ -49,6 +49,8 @@ defscene("shapes-demo",
     create("h",    heart({ size: 1.8,   color: "#ec4899", fillOpacity: 0.8, at: [ 2, -2] }))));
 ```
 
+![shapes demo](docs/media/shapes.gif)
+
 ▶ [Run in playground](https://tamlt2704.github.io/tsanim/#lesson-2-shapes) · [`examples/course/02-shapes.ts`](examples/course/02-shapes.ts)
 
 ---
@@ -74,6 +76,8 @@ defscene("animations-demo",
 ```
 
 Available rates: `"smooth"` (default), `"linear"`, `"ease-in"`, `"ease-out"`, `"there-and-back"`, `"wiggle"`.
+
+![animations demo](docs/media/animations.gif)
 
 ▶ [Run in playground](https://tamlt2704.github.io/tsanim/#lesson-3-animations) · [`examples/course/03-animations.ts`](examples/course/03-animations.ts)
 
@@ -102,6 +106,8 @@ defscene("layout-demo",
 
 `arrange` · `nextTo` · `toEdge` · `group` · `surroundingRect` · `shifted`
 
+![layout demo](docs/media/layout.gif)
+
 ▶ [Run in playground](https://tamlt2704.github.io/tsanim/#lesson-4-layout) · [`examples/course/04-layout.ts`](examples/course/04-layout.ts)
 
 ---
@@ -122,6 +128,8 @@ defscene("text-demo",
 - `tex(latex)` — LaTeX via MathJax; backslashes doubled: `tex("\\frac{a}{b}")`
 - `code(src, { language })` — syntax-highlighted; supports `typescript`, `javascript`, `python`, `kotlin`, `java`, `shell`
 - `transform` between two `tex` calls morphs the symbols
+
+![text demo](docs/media/text.gif)
 
 ▶ [Run in playground](https://tamlt2704.github.io/tsanim/#lesson-5-text-and-math) · [`examples/course/05-text-and-math.ts`](examples/course/05-text-and-math.ts)
 
@@ -145,6 +153,8 @@ defscene("graphs-demo",
 - `plotOn(ax, f)` — plots any function in axis coordinates
 - `c2p(ax, [x, y])` — converts axis coordinates to screen position
 - `area(ax, f, [a, b])` — shaded area under the curve
+
+![graphs demo](docs/media/graphs.gif)
 
 ▶ [Run in playground](https://tamlt2704.github.io/tsanim/#lesson-6-graphs) · [`examples/course/06-graphs.ts`](examples/course/06-graphs.ts)
 
@@ -172,6 +182,8 @@ defscene("updaters-demo",
   always("dot",   s => dot({ radius: 0.1, color: "red", at: onCircle(angle(s)) })),
   play({ runTime: 6, rate: "linear" }, setValue("angle", tau)));
 ```
+
+![trackers demo](docs/media/updaters.gif)
 
 ▶ [Run in playground](https://tamlt2704.github.io/tsanim/#lesson-7-updaters) · [`examples/course/07-updaters.ts`](examples/course/07-updaters.ts)
 
@@ -202,6 +214,8 @@ defscene("3d-demo",
 - `orbitCamera(angle)` · `moveCamera({ phi, zoom })` — animated camera moves
 - `transform` between surfaces morphs the mesh
 
+![3d demo](docs/media/3d.gif)
+
 ▶ [Run in playground](https://tamlt2704.github.io/tsanim/#lesson-8-3d) · [`examples/course/08-3d.ts`](examples/course/08-3d.ts) · [More 3D examples](examples/showcase-3d.js)
 
 ---
@@ -231,6 +245,8 @@ Built-in: `table` · `matrix` · `vectorField` · `network`
 
 Plugins: `chess` · `ds` (data structures) · `algo` (algorithm walkthroughs) · `physics` · `geo` (maps) · `hanzi` · `cloud` · `ide`
 
+![ready-made demo](docs/media/ready-made.gif)
+
 ▶ [Run in playground](https://tamlt2704.github.io/tsanim/#lesson-9-ready-made) · [`examples/course/09-ready-made.ts`](examples/course/09-ready-made.ts)
 
 ---
@@ -257,6 +273,8 @@ defscene("narration-demo",
 ```
 
 For a real voice, pass an audio file: `voiceover({ text: "...", audio: "line1.mp3" }, ...)`
+
+![narration demo](docs/media/narration.gif)
 
 ▶ [Run in playground](https://tamlt2704.github.io/tsanim/#lesson-10-narration) · [`examples/course/10-narration.ts`](examples/course/10-narration.ts)
 
@@ -302,6 +320,8 @@ defscene("branded", brand(lesson, { intro, watermark: "My Channel" }).steps);
 ```
 
 `brand(lesson, { intro, outro, watermark, transition })` — wraps a scene with title card, end card and watermark.
+
+![project demo](docs/media/project.gif)
 
 ▶ [Run in playground](https://tamlt2704.github.io/tsanim/#lesson-12-project) · [`examples/course/12-project.ts`](examples/course/12-project.ts)
 
