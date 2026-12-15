@@ -2,6 +2,8 @@
 
 Make animated explainer videos in TypeScript. Write code, get an MP4.
 
+![cube story demo](docs/media/cube-story.gif)
+
 > **New here?** The step-by-step course is in [TUTORIAL.md](TUTORIAL.md).
 
 ---
