@@ -1,0 +1,14 @@
+# Video editing without code: a clip with a title, notes and marks, music and a sound effect.
+# File paths are relative to the project folder. Positions: 0, 0 is the middle; the frame is 14.2 by 8.
+video "examples/media/sample.mp4" for 8 volume 0
+
+caption "A drive at sunrise" start 0 for 3 at top size 64 fade 0.5
+
+annotate circle at -2.7, -0.1 radius 1.1 start 1.6 for 1
+caption "the sun" start 1.6 for 1 at -2.7, 1.6 color yellow size 36
+
+annotate arrow from 2.5, -1 to 4.5, -2.5 start 5.5 for 1.5 fade 0.2
+caption "a red car" start 5.5 for 1.5 at 1.8, -0.6 color yellow size 40 fade 0.2
+sound "examples/media/ding.wav" start 5.5 volume 0.8
+
+music "examples/media/music.wav" volume 0.5 fade in 1 fade out 2

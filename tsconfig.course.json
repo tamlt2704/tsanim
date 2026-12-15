@@ -1,0 +1,18 @@
+{
+  // Type-checks the tutorial lessons against the built types (dist/), exactly what an installed package gives a user. Run npm run build first.
+  "compilerOptions": {
+    "target": "ES2022",
+    "module": "ESNext",
+    "moduleResolution": "bundler",
+    "strict": true,
+    "noEmit": true,
+    "skipLibCheck": true,
+    "allowJs": true,
+    "checkJs": false,
+    "paths": {
+      "tsanim": ["./dist/core/index.d.ts"],
+      "tsanim/plugins/*": ["./dist/plugins/*.d.ts"]
+    }
+  },
+  "include": ["examples/course"]
+}
